@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+    <h1 id="title">Health & Wellness Survey</h1>
+    <p id="description">Help us improve our community health programs by sharing your wellness habits and preferences</p>
+    <form id="survey-form">
+      <label id="name-label" for="name">Name:</label>
+      <input required id="name" type="text" placeholder="e.g Okafor Kingsley"/>
+      <label id="email-label" for="email">Email:</label>
+      <input required id="email" type="email" placeholder="example@email.com"/>
+      <label id="number-label" for="number">Number:</label>
+      <input id="number" type="number" placeholder="e.g 07055555565" min="11" max="13"/>
+      <p>How would you rate the healthcare system in the community?</p>
+      <select id="dropdown">
+        <option value="poor">Poor</option>
+        <option value="fair">Fair</option>
+        <option selected value="great">Great</option>
+      </select>
+      <p>Do you think it can be better?</p>
+      <input type="radio" id="yes" value="yes" name="choice">
+      <label for="yes">Yes</label>
+      <input type="radio" id="no" value="no" name="choice">
+      <label for="no">No</label>
+      <input type="radio" id="maybe" value="maybe" name="choice">
+      <label for="maybe">Maybe</label>
+      <p>Which area(s) do you think that needs improvement</p>
+      <input type="checkbox" id="customercare" value="customercare" name="choice">
+      <label for="customercare">Customercare</label>
+      <input type="checkbox" id="treatment" value="treatment" name="choice">
+      <label for="treatment">Treatment</treatment>
+      <input type="checkbox" id="cost" value="cost" name="choice">
+      <label for="cost">Cost</label>
+      <p>Additional comment</p>
+      <textarea rows="10" cols="50"></textarea>
+      <button type="submit" id="submit">Submit</button>
+    </form>   
+  </body>
+</html>
